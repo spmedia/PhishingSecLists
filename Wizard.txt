@@ -3844,6 +3844,7 @@ back.jpg
 back.js
 back.json
 back.jsonl
+back.log
 back.ndjson
 back.php
 back.png
@@ -3979,6 +3980,7 @@ bak
 bak.js
 bak.json
 bak.jsonl
+bak.log
 bak.ndjson
 bak.txt
 bak.zip
@@ -9539,6 +9541,7 @@ index.html
 index.html.bak
 index.js
 index.json
+index.log
 index.old
 index.php
 index.php-bak
@@ -9624,6 +9627,7 @@ index_old.html
 index_old.php
 indexhome.zip
 indexmain.zip
+indexs.log
 indexs.zip
 indextest.html
 indextest.php
@@ -11062,9 +11066,11 @@ logmasuk.json
 logmasuk.php
 logmasuk.txt
 logo_sysadmin/
+logoff.log
 logou.php
 logout
 logout.asp
+logout.log
 logout/
 LOGS
 Logs
@@ -16048,6 +16054,7 @@ START.zip
 Start.zip
 start.zip
 started
+started.log
 started.php
 started.txt
 starter-template.html
@@ -16056,6 +16063,7 @@ starter.php
 starter_template.html
 starting
 starting.csv
+starting.log
 starting.php
 startup.bat
 startupp.bat
@@ -16063,6 +16071,7 @@ startupppp.bat
 stat.csv
 stat.gzip
 stat.json
+stat.log
 stat.php
 stat.rar
 stat.txt
@@ -16087,6 +16096,7 @@ stats.html
 stats.jpeg
 stats.jpg
 stats.json
+stats.log
 STATS.md
 stats.md
 stats.mp3
@@ -16170,10 +16180,12 @@ stop
 stop.csv
 stop.ini
 stop.js
+stop.log
 stop.php
 stop.txt
 stop.zip
 stopped
+stopped.log
 stopped.php
 stopped.txt
 stopped.zip
@@ -16181,6 +16193,7 @@ stopping
 stopping.php
 stopping.txt
 stopping.zip
+stops.log
 storage
 storage.gzip
 storage.rar
