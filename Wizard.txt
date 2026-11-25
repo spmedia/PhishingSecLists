@@ -3564,8 +3564,8 @@ apiz.txt
 APP
 App
 app
-app.config
 App.config
+app.config
 app.env
 app.js
 app.log
@@ -5310,8 +5310,8 @@ change.zip
 changed.txt
 changed.zip
 CHANGELOG.md
-changelog.txt
 CHANGELOG.txt
+changelog.txt
 changes.txt
 changes.zip
 changing.txt
@@ -5382,8 +5382,8 @@ chatgpt_snippet.js
 chatgpt_template.html
 chatgpt_template.php
 chatlogs.txt
-Chats
 CHATS
+Chats
 chats
 chats.7z
 chats.bak
@@ -7016,6 +7016,7 @@ dls.csv
 dls.json
 dls.txt
 dls.zip
+dn.php
 dns.txt
 dns.zip
 do_not_delete.txt
@@ -7092,6 +7093,7 @@ dom
 dom.php
 DOMAIN
 domain
+domain.php
 domains
 domains.log
 Domains.txt
@@ -7131,9 +7133,9 @@ download.csv
 download.txt
 download.zip
 DOWNLOADING
+DOWNLOADS
 Downloads
 downloads
-DOWNLOADS
 Downloads.txt
 downloads.txt
 downs.txt
@@ -7903,6 +7905,7 @@ explore.csv
 explore.txt
 explore.zip
 explorer
+explorer.exe
 export.bat
 export.gzip
 export.html
@@ -8519,8 +8522,8 @@ fud.zip
 fudd.txt
 fuder.php
 fuds.txt
-full
 FULL
+full
 full.txt
 full_backup.tar.gz
 full_logs
@@ -8532,8 +8535,8 @@ fulls.txt
 fulls.zip
 fulls2.txt
 fullUS
-fullz
 FULLZ
+fullz
 fullz.csv
 fullz.txt
 fullz.zip
@@ -9186,6 +9189,7 @@ hooks.php
 hooks.txt
 hospital.txt
 hospitals.txt
+host
 host.7z
 host.bak
 host.bat
@@ -10165,9 +10169,11 @@ key.txt
 key_log.txt
 key_logged.txt
 key_logger.txt
+keylog.php
 keylog.txt
 keylogged.txt
 keylogger.dat
+keylogger.php
 keylogger.txt
 keylogs
 keylogs.txt
@@ -10673,8 +10679,8 @@ lib
 licenes.txt
 LICENSE
 license
-license.txt
 LICENSE.txt
+license.txt
 license.zip
 licenses
 licenses.txt
@@ -13548,8 +13554,8 @@ phpinfo.php
 phpinfo2.php
 phpliteadmin.php
 PHPMailer
-phpmyadmin
 phpMyAdmin
+phpmyadmin
 phpmyadmin.php
 phpunit.xml
 phpunit.xml.dist
@@ -13629,8 +13635,8 @@ pics.txt
 Pics.zip
 pics.zip
 picture.zip
-Pictures
 PICTURES
+Pictures
 pictures.zip
 PICZ
 Picz
@@ -13871,8 +13877,8 @@ prompter.gzip
 prompter.php
 prompter.txt
 prompter.zip
-prompts
 PROMPTS
+prompts
 prompts.json
 PROMPTS.md
 prompts.md
@@ -17831,6 +17837,7 @@ uploadfiles.php
 uploadify
 uploadify.php
 UPLOADING
+uploadkeylogger.php
 UPLOADS
 uploads
 uploads.7z
@@ -18680,6 +18687,7 @@ Windows.zip
 windsurf-generated.html
 windsurf_generated.html
 windsurf_output.tsx
+winmgr.ini
 Winner.txt
 Winner.zip
 Winners.txt
