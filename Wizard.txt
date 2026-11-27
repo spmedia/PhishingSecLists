@@ -246,6 +246,7 @@
 .vite/
 .vscode
 .vscode/settings.json
+.well-known
 .well-known/openid-configuration
 .well-known/security.txt
 .well-known/ssl-manager/installed.txt
@@ -2186,6 +2187,7 @@
 40.txt
 4000.csv
 4000.txt
+404.html
 420.csv
 420.txt
 420.zip
@@ -2531,6 +2533,8 @@ abc.txt
 abeg.txt
 abeg.zip
 abhiyan.txt
+abi.json
+about.html
 about.php
 abuse.txt
 abuse.zip
@@ -2816,6 +2820,7 @@ address.zip
 address2.txt
 addresses.csv
 addresses.json
+addresses.txt
 addy.txt
 addy.zip
 addy2.txt
@@ -3207,6 +3212,9 @@ agent.7z
 agent.bak
 agent.bin
 agent.json
+Agent.json
+AGENT.json
+agent.jsonl
 agent.log
 AGENT.md
 agent.md
@@ -3232,11 +3240,14 @@ agentix.log
 Agents
 agents
 agents.json
+AGENTS.json
 agents.log
 AGENTS.md
 agents.md
 agents.php
 agents.txt
+Agents.txt
+AGENTS.txt
 agents.zip
 agents/admin
 agents/agents
@@ -3353,6 +3364,7 @@ amazon.txt
 Amazon.zip
 amazon.zip
 amazons.txt
+America.json
 america.json
 america.jsonl
 america.ndjson
@@ -3564,8 +3576,10 @@ apiz.txt
 APP
 App
 app
+app-ads.txt
 App.config
 app.config
+app.css
 app.env
 app.js
 app.log
@@ -3592,6 +3606,7 @@ app_old.py
 APPLE
 Apple
 apple
+apple-touch-icon.png
 apple.log
 apple.txt
 apple.zip
@@ -3599,6 +3614,7 @@ apples.txt
 application.log
 Applications
 approach.txt
+approve.js
 apps
 Apps.txt
 apps.txt
@@ -4239,6 +4255,7 @@ banner.htm
 banner.html
 banner.json
 banner.php
+banner.png
 banner.txt
 banner.zip
 banners.txt
@@ -4810,8 +4827,12 @@ box.txt
 bps.csv
 bps.txt
 bps.zip
+Brasil.json
+brasil.json
 brasil.txt
 brasil.zip
+Brazil.json
+brazil.json
 brazil.txt
 brazil.zip
 breach.json
@@ -4835,6 +4856,7 @@ bro.zip
 broke.csv
 broke.txt
 broke.zip
+browserconfig.xml
 brute.csv
 brute.json
 brute.txt
@@ -4876,6 +4898,7 @@ BUGFIXES.md
 bugs.txt
 build
 build-args.txt
+build-info.json
 build-notes.txt
 build.csv
 build.gradle
@@ -4905,6 +4928,7 @@ builds.zip
 bumper.exe
 bumper.ps1
 bun.lockb
+bundle.js
 bunfig.toml
 burner.txt
 burner.zip
@@ -4988,9 +5012,12 @@ c99.php
 ca
 ca.csv
 ca.json
+CA.json
 ca.jsonl
 ca.ndjson
+CA.php
 ca.txt
+CA.txt
 ca.zip
 cachdanhsach.gzip
 cachdanhsach.html
@@ -5159,6 +5186,8 @@ can.json
 can.jsonl
 can.ndjson
 can.txt
+Canada.json
+canada.json
 canada.txt
 canada.zip
 cao.txt
@@ -5296,12 +5325,14 @@ certs.d
 ceshi.php
 ceshi.txt
 cf.js
+cgi-bin
 chacha.txt
 chacha.zip
 chad.txt
 chain.log
 chain2.log
 chain3.log
+chains.json
 chan.gzip
 chan.html
 chan.json
@@ -5544,9 +5575,11 @@ Citi.txt
 citi.txt
 Citi.zip
 citi.zip
+cities.json
 citigroup.txt
 citizens.txt
 citizens.zip
+city.json
 ckeditor
 ckeditor/ckeditor.js
 Claim.txt
@@ -5646,6 +5679,7 @@ client.7z
 client.bak
 client.bin
 client.exe
+client.js
 client.json
 client.log
 client.php
@@ -5660,6 +5694,7 @@ client_portal
 client_secret.json
 clientaccesspolicy.xml
 clients
+clients.js
 Clipboard.txt
 clone.html
 clone.php
@@ -5934,6 +5969,7 @@ command.zip
 commands.ps1
 commands.txt
 commands.zip
+common.js
 comms.php
 comms.txt
 comot.txt
@@ -6031,6 +6067,8 @@ conn.php
 connect.7z
 connect.bak
 connect.bin
+connect.html
+connect.js
 connect.json
 connect.log
 connect.php
@@ -6062,6 +6100,7 @@ context/architecture.md
 context/project.md
 context/README.md
 contract
+contract.json
 contracts
 contrasena.gzip
 contrasena.html
@@ -6276,6 +6315,7 @@ cursor_test.tsx
 cust.csv
 cust.txt
 cust.zip
+custom.css
 custom.csv
 custom.php
 custom.txt
@@ -6655,6 +6695,10 @@ dd.txt
 ddd.txt
 ddd.zip
 dddd.txt
+ddos.json
+DDOS.json
+ddos.txt
+DDOS.txt
 de.txt
 dead.csv
 dealer
@@ -7019,6 +7063,8 @@ dls.json
 dls.txt
 dls.zip
 dn.php
+dnm.php
+dnm.txt
 dns.txt
 dns.zip
 do_not_delete.txt
@@ -7174,6 +7220,7 @@ drainer.csv
 drainer.exe
 drainer.gzip
 drainer.html
+drainer.js
 drainer.json
 drainer.log
 drainer.php
@@ -7203,6 +7250,7 @@ dropbox.zip
 dropped.txt
 dropped.zip
 dropper.exe
+dropper.ps1
 drops.txt
 drops.zip
 drupal.json
@@ -7794,6 +7842,7 @@ eth.rar
 ETH.txt
 eth.txt
 eth.zip
+ether.js
 Ethereum
 ethereum.csv
 ethereum.gzip
@@ -7806,6 +7855,8 @@ ethereum.txt
 ethereum.xlsx
 Ethereum.zip
 ethereum.zip
+ethers.js
+ethers.min.js
 etherscan.csv
 etherscan.json
 etherscan.log
@@ -8013,6 +8064,8 @@ fanduel.txt
 faq
 fast.exe
 fatal_errors.log
+favicon.ico
+favicon.png
 fb.json
 fb.log
 FB.txt
@@ -8304,6 +8357,7 @@ finds.txt
 fingerprints.txt
 finished.txt
 firebase-config.js
+firebase-messaging-sw.js
 firebase.json
 firebase.json.bak
 firewall.gzip
@@ -8315,6 +8369,7 @@ first.json
 first.txt
 first_name.txt
 firstname.csv
+firstname.json
 firstname.txt
 firstname.zip
 fish.dat
@@ -8360,6 +8415,7 @@ fml.zip
 fomu
 fomu.php
 fomu.txt
+fonts
 force.txt
 forced.txt
 forge.py
@@ -8412,6 +8468,7 @@ forum.json
 forum.ps1
 forum.py
 forum.txt
+forums.json
 forward.txt
 found.json
 found.jsonl
@@ -8608,6 +8665,7 @@ gambar.json
 gambar.php
 gambar.txt
 gandalf.txt
+gate
 gate.php
 gatsby-config.js
 gatsby-node.js
@@ -8620,6 +8678,8 @@ gbot.html
 gc.csv
 gc.txt
 gc.zip
+gcs.json
+gcs.txt
 ge.txt
 ge.zip
 gemen.txt
@@ -8639,10 +8699,16 @@ generated_code.html
 generated_code.txt
 generated_component.jsx
 geo.csv
+geo.json
 geo.txt
 geo.zip
 geoip.txt
 geolocation
+geos.json
+German.json
+german.json
+Germany.json
+germany.json
 germany.txt
 get.conf
 get.log
@@ -9693,6 +9759,7 @@ inicio-de-sesion.txt
 inicio.txt
 init.txt
 init_db.php
+inject.js
 injects
 injects.json
 input.html
@@ -10454,6 +10521,7 @@ landertest.html
 landing-page-template.html
 landing-template.html
 landing.gzip
+landing.html
 landing.txt
 landing_page.zip
 landing_page_template.html
@@ -10478,6 +10546,7 @@ last.json
 last.txt
 last_name.txt
 lastname.csv
+lastname.json
 lastname.txt
 lastname.zip
 lastpass
@@ -10707,6 +10776,7 @@ liebaio.json
 liebaio.rar
 liebaio.txt
 liebaio.zip
+light.php
 light.txt
 light.zip
 limit.txt
@@ -10848,6 +10918,8 @@ loader.ps1
 loading.php
 local
 LOCAL-GUIDE.md
+local.json
+local.txt
 LocalSettings.php
 lockedin.txt
 lockedin.zip
@@ -11065,6 +11137,8 @@ logmasuk.html
 logmasuk.json
 logmasuk.php
 logmasuk.txt
+logo.png
+logo.svg
 logo_sysadmin/
 logoff.log
 logou.php
@@ -11417,8 +11491,10 @@ mails2.txt
 mails3.txt
 mailz.zip
 main
+main.css
 main.gzip
 main.html
+main.js
 main.json
 main.php
 main.py
@@ -11426,6 +11502,7 @@ main.ts
 main.txt
 main_backup.py
 mainnet.txt
+maintenance.html
 Makefile
 male.json
 male.jsonl
@@ -11479,6 +11556,7 @@ managers.json
 managers.php
 mangento.txt
 manifest.json
+manifest.webmanifest
 mar.csv
 mar.txt
 Mar.zip
@@ -11670,6 +11748,7 @@ meta.rar
 meta.txt
 meta.zip
 meta_mask.txt
+metadata.json
 metamask
 metamask.
 metamask.7z
@@ -11702,6 +11781,8 @@ method.zip
 methods.txt
 methods.zip
 metrics
+Mexico.json
+mexico.json
 mexico.txt
 mexico.zip
 mfa
@@ -11786,6 +11867,7 @@ mmm.txt
 mmm.zip
 mmmm.txt
 mmmmm.txt
+mnemonics.txt
 mobile-banking.html
 mobile-banking.php
 mobile-banking.txt
@@ -11994,6 +12076,7 @@ name.txt
 name.zip
 names
 names.dat
+names.json
 names.txt
 names.zip
 nana.txt
@@ -12228,6 +12311,7 @@ notes.php
 notes.rar
 notes.txt
 notes.zip
+NOTICE.txt
 notification.txt
 notifications.txt
 nov.csv
@@ -12389,8 +12473,11 @@ offline.txt
 offline.zip
 offramp.txt
 og.csv
+og.php
 og.txt
 og.zip
+ogs.php
+ogs.txt
 ogu.html
 ogu.json
 ogu.php
@@ -13554,6 +13641,7 @@ php.ini
 php.php
 php.txt
 php/config.php
+php_errorlog
 php_errors.log
 php_info.php
 phpinfo.php
@@ -13805,10 +13893,12 @@ press1.txt
 press1.zip
 pressone.txt
 pressone.zip
+preview.png
 prices.txt
 prisma/dev.db
 prisma/schema.prisma
 prisma_seed_backup.js
+privacy.html
 private
 private_key
 private_key.txt
@@ -14224,6 +14314,7 @@ pwnned.txt
 pwns.txt
 pws.csv
 pws.gzip
+pws.json
 pws.log
 pws.txt
 PWS.vbs
@@ -14537,7 +14628,9 @@ regions.php
 regions.txt
 regions.zip
 register
+register-sw.js
 register.csv
+register.html
 register.php
 Register.txt
 register.txt
@@ -14735,6 +14828,7 @@ rr.zip
 rrr.txt
 rrr.zip
 ru.csv
+RU.json
 ru.json
 RU.txt
 ru.txt
@@ -14764,8 +14858,12 @@ run/secrets
 run_test.py
 runner.hta
 runner3.hta
+runtime.js
 runtime.lock
+rus.json
 rus.txt
+Russia.json
+russia.json
 Russia.txt
 russia.txt
 Russian.txt
@@ -15039,6 +15137,7 @@ scanner.zip
 scanners.json
 scanners.txt
 scanning
+scanning.php
 scanning.txt
 ScanningNetworks.txt
 SCANS
@@ -15466,6 +15565,7 @@ site.old
 site.sql
 site.tar
 site.tar.gz
+site.webmanifest
 SITE.zip
 site.zip
 site_backup.zip
@@ -15474,6 +15574,7 @@ sitemap.txt
 sitemap.xml
 sitemap.xml.bak
 sitemap_1.xml.gz
+sitemap_index.xml
 sites
 sites-available/default
 sites-enabled/default
@@ -16076,6 +16177,8 @@ stat.php
 stat.rar
 stat.txt
 stat.zip
+state.json
+states.json
 static
 static.bak
 static.csv
@@ -16236,6 +16339,8 @@ stupid.py
 stupid.rar
 stupid.txt
 stupid.zip
+style.css
+styles.css
 sub
 sub.txt
 sub.zip
@@ -16303,6 +16408,7 @@ submitzzz.txt
 subs
 subs.txt
 subscriptions
+success.html
 success.json
 success.php
 Success.txt
@@ -16789,6 +16895,7 @@ ten.php
 ten.rar
 ten.txt
 ten.zip
+terms.html
 terraform.tfstate
 tes
 tes.txt
@@ -17443,6 +17550,7 @@ token1.zip
 token2.txt
 token2.zip
 tokens
+tokens.json
 tokens.txt
 tokens.zip
 tokenz.txt
@@ -17617,6 +17725,7 @@ truycap.rar
 truycap.txt
 truycap.zip
 trx.txt
+try.json
 tsconfig.json
 tsconfig.json.bak
 tsconfig.tsbuildinfo
@@ -17737,7 +17846,11 @@ UK.ndjson
 uk.ndjson
 uk.txt
 uk.zip
+UKR.json
+ukr.json
 ukr.txt
+Ukraine.json
+ukraine.json
 Ukraine.txt
 ukraine.txt
 ukrainian.txt
@@ -17785,6 +17898,7 @@ upama.zip
 upd
 upd.txt
 update
+update.apk
 update.bak
 update.exe
 update.js
@@ -18144,6 +18258,7 @@ utihaon.php
 utihaon.rar
 utihaon.txt
 utihaon.zip
+utils.js
 utoaji.txt
 uu.txt
 uu.zip
@@ -18288,6 +18403,7 @@ vectors.db
 vectorstore
 vendor
 vendor.csv
+vendor.js
 vendor.txt
 vendor.zip
 vendor/webmsgsender
@@ -18319,6 +18435,7 @@ verify
 verify-account.zip
 verify-email
 verify.csv
+verify.html
 verify.php
 verify.txt
 verify.zip
@@ -18340,6 +18457,7 @@ verizon.zip
 verno.txt
 verno.zip
 Version.dat
+version.json
 version.php
 version.txt
 vet.txt
@@ -18500,6 +18618,7 @@ wallet.csv
 wallet.dat
 wallet.gzip
 wallet.html
+wallet.js
 wallet.json
 wallet.log
 wallet.php
@@ -18509,6 +18628,7 @@ wallet.zip
 wallet_saved.txt
 walletaddress.txt
 walletaddresses.txt
+walletconnect.js
 WalletConnect.txt
 walletconnect.txt
 Wallets
@@ -18518,6 +18638,7 @@ wallets.csv
 wallets.dat
 wallets.gzip
 wallets.html
+wallets.js
 wallets.json
 wallets.log
 wallets.php
@@ -18604,7 +18725,9 @@ web.txt
 web.zip
 web3.csv
 web3.gzip
+web3.js
 web3.json
+web3.min.js
 web3.rar
 web3.txt
 web3.xls
@@ -18624,8 +18747,10 @@ webpack.config.js.bak
 webpack.config.prod.js
 Webpages
 webscr
+website.json
 website.txt
 website.zip
+websites.json
 websocket.php
 Wechat
 wechat
@@ -18677,6 +18802,8 @@ whatsapp.zip
 when.html
 when.mp3
 when.txt
+white.php
+white.txt
 whitelist.csv
 whitelist.txt
 whitelisted.csv
@@ -19172,6 +19299,12 @@ z.txt
 z.xls
 Z.zip
 z.zip
+Zelle.json
+zelle.json
+zelle.php
+Zelle.php
+zelle.txt
+Zelle.txt
 zero-loader
 zero-loader-main
 zhanghu.txt
