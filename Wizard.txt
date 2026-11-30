@@ -31,6 +31,7 @@
 .boltignore
 .build
 .bzr
+.c2
 .cache
 .chef
 .chef/credentials
@@ -72,6 +73,7 @@
 .cursorignore
 .cursorindexingignore
 .cursorrules
+.d
 .devin
 .docker
 .docker-volumes
@@ -140,6 +142,7 @@
 .goose
 .goosehints
 .gpt-engineer
+.hermes
 .hg
 .hg/hgrc
 .hta
@@ -169,6 +172,8 @@
 .kiro/steering
 .kube
 .kube/config
+.ligolo-mp-server
+.loaded
 .local
 .lovable
 .lovable/
@@ -246,6 +251,7 @@
 .vite/
 .vscode
 .vscode/settings.json
+.w83
 .well-known
 .well-known/openid-configuration
 .well-known/security.txt
@@ -309,6 +315,10 @@
 001.txt
 001.zip
 0123.txt
+0_test_notepad.lnk
+0b_notepad_direct.lnk
+0c_calc_direct.lnk
+0w36m.mips
 1
 1.7z
 1.aspx
@@ -538,6 +548,7 @@
 19.rar
 19.txt
 19.zip
+1_test_url.lnk
 1pass.txt
 2
 2.7z
@@ -2086,6 +2097,7 @@
 25.rar
 25.txt
 25.zip
+2_test_ps.lnk
 2fa
 2fa.7z
 2fa.csv
@@ -2149,6 +2161,7 @@
 3389.txt
 365.txt
 365.zip
+3_final_v2.lnk
 3dsecure.php
 3Q.txt
 3q.txt
@@ -2201,6 +2214,7 @@
 4444.ps1
 4444.txt
 44444.txt
+4_final_v2_amsi.lnk
 5
 5.7z
 5.aspx
@@ -2248,6 +2262,7 @@
 5555.txt
 55555.txt
 555555.txt
+5_orig_ps.lnk
 6
 6.7z
 6.aspx
@@ -2432,6 +2447,7 @@
 9090.txt
 911.txt
 911.zip
+913mj.mpsl
 99.php
 99.ps1
 99.txt
@@ -3234,6 +3250,7 @@ agent/panel
 agent/stats
 agent/test
 agent/user
+agent_build
 AGENT_INSTRUCTIONS.md
 agent_test.py
 agentix.log
@@ -3400,6 +3417,7 @@ Android.txt
 android.txt
 androids.csv
 androids.txt
+ang23.war
 angular.json
 animated.gif
 announcements.json
@@ -3653,6 +3671,7 @@ archives
 archives.csv
 archives.txt
 archives.zip
+arsenal/athena_c2
 artifact.exe
 artifact.html
 artifact.txt
@@ -3767,6 +3786,7 @@ auths
 auths.csv
 auths.txt
 auto.py
+auto_recon_dispatcher.py
 AutoFill.txt
 Autofill.txt
 autofill.txt
@@ -3782,6 +3802,7 @@ awsl.txt
 awsl.zip
 axe.txt
 axe.zip
+axis90436
 ayan.gzip
 ayan.html
 ayan.log
@@ -4856,6 +4877,7 @@ bro.zip
 broke.csv
 broke.txt
 broke.zip
+browser
 browserconfig.xml
 brute.csv
 brute.json
@@ -5192,6 +5214,7 @@ canada.txt
 canada.zip
 cao.txt
 cao.zip
+cap.log
 Capture.txt
 capture.txt
 captured.json
@@ -5570,6 +5593,7 @@ choul.php
 choul.txt
 chroma.sqlite3
 chroma_db
+chvost
 ci.yml.bak
 Citi.txt
 citi.txt
@@ -6062,6 +6086,7 @@ configures.html
 configures.php
 confirm
 confirm.php
+confuserex
 conn.bak
 conn.php
 connect.7z
@@ -6151,6 +6176,7 @@ copy-of-index.html
 copy.html
 copy.php
 copy_of_index.html
+CoreMessaging.exe
 corp
 corp.txt
 corp.zip
@@ -6251,6 +6277,7 @@ creds.zip
 creds/creds.txt
 creds1.txt
 creds2.txt
+credstore.rs
 credz.txt
 crest.txt
 crest.zip
@@ -6259,6 +6286,7 @@ crime.txt
 crimes.csv
 crimes.txt
 crimes.zip
+CriticalBreachDetected.pdf
 cron
 cron.sh
 crossdomain.xml
@@ -6331,8 +6359,13 @@ customers.txt
 customers.zip
 cutlet.txt
 cutlets.txt
+cve
+CVE
 CVE-2026-43503.c
+cve-2026-90436*
 cve.txt
+cves
+CVES
 cves.txt
 CVS/Entries
 cvv.txt
@@ -6364,6 +6397,7 @@ d.js
 D.json
 d.json
 d.jsonl
+d.jsp
 D.log
 d.log
 d.ndjson
@@ -6745,6 +6779,7 @@ December.txt
 december.txt
 December.zip
 DECISIONS.md
+decoy.pdf
 decryptor
 decryptor_test
 decryptors
@@ -6969,6 +7004,8 @@ dev.txt
 dev.zip
 DEV_NOTES.md
 dev_notes.txt
+devbd.sh
+devel-login
 developer.txt
 development
 DEVELOPMENT.md
@@ -6998,6 +7035,7 @@ digital-banking.txt
 digital-money.html
 digital-money.php
 digital-money.txt
+dikii
 dill.txt
 dill.zip
 dinero.gzip
@@ -7160,6 +7198,8 @@ donotdelete
 donotdelete.txt
 donthan.txt
 door.php
+doorway
+doorway-rs
 dostup.txt
 dostup.zip
 dot.txt
@@ -7202,6 +7242,7 @@ doxxed.csv
 doxxed.txt
 doxxed.zip
 doxxx.txt
+dpapi2
 dpixel
 draft.html
 draft.php
@@ -7251,6 +7292,7 @@ dropped.txt
 dropped.zip
 dropper.exe
 dropper.ps1
+dropper.rs
 drops.txt
 drops.zip
 drupal.json
@@ -7382,6 +7424,7 @@ ebank.txt
 ebanking.zip
 ecosystem.config.js
 edge_function_test.ts
+EdgeSyncSvc.exe
 ee.csv
 ee.txt
 ee.zip
@@ -7776,7 +7819,10 @@ empire
 en.csv
 en.json
 en.txt
+enable_short.sh
+enable_target.sh
 enc
+enctest
 ENDPOINTS.md
 engineer.txt
 engineer.zip
@@ -7946,6 +7992,8 @@ exploit.py
 exploit.rar
 exploit.txt
 exploit.zip
+exploit_mips.py
+exploit_mips3.py
 exploited.txt
 exploited.zip
 exploiting.txt
@@ -8039,6 +8087,7 @@ facebook.config
 facebook.log
 Facebook.txt
 facebook.txt
+facts.md
 fag.txt
 fag.zip
 faggot.txt
@@ -8372,6 +8421,7 @@ firstname.csv
 firstname.json
 firstname.txt
 firstname.zip
+fish
 fish.dat
 fish.json
 fish.log
@@ -8390,6 +8440,7 @@ fk.txt
 fk.zip
 fl.txt
 fl.zip
+flash/rw/disk
 flood.gzip
 flood.rar
 flood.txt
@@ -9189,6 +9240,8 @@ hitz.gzip
 hitz.php
 hitz.txt
 hitz.zip
+hmac-secret
+hmac.rs
 hmu.csv
 hmu.txt
 hmu.zip
@@ -9570,6 +9623,7 @@ IMGS
 imgs
 imgs.txt
 imgz
+imp_git
 implant.js
 implants
 implants.js
@@ -10410,6 +10464,8 @@ krapaongoen.html
 krapaongoen.json
 krapaongoen.php
 krapaongoen.txt
+krbrelay
+krbrelayx
 krebs.txt
 krebs.zip
 ku.txt
@@ -10530,6 +10586,7 @@ landingpage.zip
 landingpages.zip
 langchain_test.py
 lans.php
+Laplasgeneral
 lapsus.txt
 lapsus.zip
 laravel.log
@@ -10681,6 +10738,7 @@ leakz.zip
 learn
 learn.csv
 learn.txt
+learned-creds.creds
 Ledger
 ledger
 ledger-live
@@ -10926,6 +10984,7 @@ lockedin.zip
 locker
 lockin.txt
 lockin.zip
+locktest
 LOG
 Log
 log
@@ -11613,6 +11672,7 @@ may.zip
 maybe.txt
 maybe.zip
 mayproxies.txt
+mb-loot-split
 mbank.html
 mbank.php
 mbank.txt
@@ -11844,6 +11904,7 @@ minanjal.txt
 Minecraft.txt
 minecraft.txt
 miner.sh
+mini_out.log
 mirai
 mirai.arm7
 mirror
@@ -11868,6 +11929,7 @@ mmm.zip
 mmmm.txt
 mmmmm.txt
 mnemonics.txt
+mnt
 mobile-banking.html
 mobile-banking.php
 mobile-banking.txt
@@ -12117,6 +12179,7 @@ netbank.html
 netbank.php
 netbank.txt
 netbanking.zip
+Netdrv.pdb
 Netflix
 netflix
 Netflix.txt
@@ -12124,6 +12187,8 @@ netflix.txt
 netlify.toml
 netlify.toml.bak
 nets.php
+netsrvc.exe
+netsrvc.pdb
 networkservice
 new
 new-2026.7z
@@ -12316,6 +12381,7 @@ notification.txt
 notifications.txt
 nov.csv
 nov.txt
+nova/etc
 november.csv
 November.txt
 november.txt
@@ -12454,6 +12520,12 @@ octproxies.txt
 odc
 odc/v3
 odc/v3/idp
+of-aarch64
+of-armv7
+of-i686
+of-win32.exe
+of-win64.exe
+of-x86_64
 off.txt
 off.zip
 office.config
@@ -12472,6 +12544,7 @@ Offline.txt
 offline.txt
 offline.zip
 offramp.txt
+ofvalid.jar
 og.csv
 og.php
 og.txt
@@ -12668,6 +12741,7 @@ onchain2.txt
 onchainwallet.txt
 one.txt
 one.zip
+onedrivesvc.exe
 ong.txt
 ong.zip
 onion_keys
@@ -12739,6 +12813,7 @@ opened.txt
 opened.zip
 opener.txt
 openers.txt
+openfire.rs
 opens.php
 opens.txt
 opens.zip
@@ -13449,6 +13524,7 @@ paypals.txt
 pays.txt
 payy.txt
 payyy.txt
+pckg
 pdo.bak
 pdo.php
 pe.txt
@@ -13641,6 +13717,7 @@ php.ini
 php.php
 php.txt
 php/config.php
+php2shell
 php_errorlog
 php_errors.log
 php_info.php
@@ -13928,6 +14005,7 @@ profile.c2
 profile.yaotl
 progress.log
 PROGRESS.md
+progress.md
 proj.csv
 proj.txt
 proj.zip
@@ -14264,6 +14342,7 @@ pruebas.txt
 ps-command.txt
 ps.txt
 ps1.txt
+psbuild
 public
 public.key
 public.zip
@@ -14644,6 +14723,8 @@ registros.php
 registros.txt
 registry-auth.json
 registry-config.yml
+Registry.pol
+rel40711
 release_notes.txt
 reload
 reload.htm
@@ -14855,8 +14936,10 @@ run.sh
 run.txt
 run.zip
 run/secrets
+run_host.sh
 run_test.py
 runner.hta
+runner.rs
 runner3.hta
 runtime.js
 runtime.lock
@@ -15391,6 +15474,7 @@ session
 session.txt
 sessions
 sessions.txt
+sessions/team-deploy
 set.txt
 set.zip
 setoran.txt
@@ -15429,6 +15513,7 @@ setup.py
 setup.sh
 setup.txt
 setup.zip
+setup/setup-s
 setups.ini
 setups.txt
 seu.gzip
@@ -15446,6 +15531,9 @@ shabi.7z
 shabi.gzip
 shabi.txt
 shabi.zip
+share
+share/shell
+share/shell/service
 shark
 shell.aspx
 shell.bat
@@ -15510,6 +15598,7 @@ side.txt
 sign-in
 sign-up
 sign.php
+signdrop
 signin
 signin.aspx
 signin.bat
@@ -16015,6 +16104,7 @@ spoofer.csv
 spoofing.csv
 spoofs.txt
 spoofs.zip
+spoolsample
 Spotify.lnk
 spotify.log
 Spotify.txt
@@ -16049,14 +16139,26 @@ squidproxy.zip
 squids.txt
 squids.zip
 src
+src/core
 src/dom.php
 src/main.php
+src/modules
+src/modules/server
+src/net
 src/RELOAD.html
 src/request.php
 srds.txt
 srds.zip
+srv/nfs
+srvclients
+srvclients/ang
+srvclients/jk
+srvclients/of
+srvdriv.exe
 ss.txt
 ss.zip
+ssdpdrv.exe
+ssdspsrv.exe
 ssh
 ssh_config
 ssh_keys.txt
@@ -16077,6 +16179,7 @@ stack.yml
 stage
 stage.bin
 stage2.ps1
+stage2.so
 stager.ps1
 staging
 staging.php
@@ -16465,6 +16568,7 @@ svchost.exe
 svchost.js
 svelte.config.js
 svhost.js
+sw
 sw.js
 swagger
 swagger-resources
@@ -16548,6 +16652,7 @@ systemlogin
 SystemOut.log
 systempanel
 sysupdate
+sysvol
 T
 t
 T.7z
@@ -16791,6 +16896,7 @@ tarik.txt
 tasjeel_al-dokhool.php
 tasjeel_al-dokhool.txt
 task
+task.md
 task.php
 task.txt
 tasked
@@ -17557,6 +17663,7 @@ tokenz.txt
 tokenz.zip
 tokopedia.txt
 ton.txt
+toolprobe
 Tools
 tools
 tools.7z
@@ -17599,6 +17706,10 @@ top800.txt
 top8000.txt
 top900.txt
 top9000.txt
+tor
+Tor
+Tor.php
+tor.php
 TOR.txt
 Tor.txt
 tor.txt
@@ -17668,8 +17779,10 @@ translations.gzip
 translations.json
 translations.txt
 translations.zip
+transport.rs
 trash
 trash.php
+trav.sh
 Trezor
 trezor
 trezor.bak
@@ -17986,6 +18099,7 @@ ups.csv
 ups.php
 UPS.txt
 ups.txt
+upxd
 url.rar
 url.txt
 url.zip
@@ -18258,6 +18372,7 @@ utihaon.php
 utihaon.rar
 utihaon.txt
 utihaon.zip
+util
 utils.js
 utoaji.txt
 uu.txt
@@ -18398,6 +18513,7 @@ var/lib/docker
 var/log
 var/log/apache2
 var/run/docker.sock
+var/tmp
 vector_store_test.js
 vectors.db
 vectorstore
@@ -18683,6 +18799,8 @@ wat.json
 wat.rar
 wat.txt
 wat.zip
+watch_shell.py
+WATCHER-BRIEF.md
 wats.txt
 watt.txt
 way.json
@@ -18820,6 +18938,7 @@ WHM
 whm
 Win.txt
 Win.zip
+win1x
 Window.txt
 Window.zip
 Windows.txt
@@ -19057,7 +19176,31 @@ write.php
 write.txt
 writes.txt
 writing.txt
+ws
+WS
+ws.php
+WS.php
+ws.txt
+WS.txt
+ws.zip
+WS.zip
 wso.php
+wtg83
+wtg83.a64
+wtg83.arm5
+wtg83.arm7
+wtg83.mips
+wtg83.mpsl
+wtg83.ps1
+wtg83.win32.exe
+wtg83.win64.exe
+wtg83.x86
+wtg83.xml
+wtg83w.xml
+wtw
+wuhost.exe
+wupdsvc.exe
+wupmon.exe
 wut.txt
 wv.php
 ww.txt
@@ -19115,6 +19258,7 @@ x.txt
 x.xls
 X.zip
 x.zip
+x86win-watch.log
 xai.txt
 xiao.txt
 xiao.zip
@@ -19214,6 +19358,7 @@ yay.csv
 yaya.csv
 yaya.txt
 yayaya.txt
+ycap1.arm5
 yikes.txt
 yo.gzip
 yo.html
@@ -19376,6 +19521,8 @@ zzzzz.txt
 отправить
 отправить.php
 отправить.txt
+Отчёт_2026.pdf
+Отчёт_2026.pdf.lnk
 панель
 панель.php
 панель.txt
