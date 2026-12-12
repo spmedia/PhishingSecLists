@@ -3693,6 +3693,8 @@ asdf
 asdf.js
 asdf.php
 asdf.txt
+asdf/backup.zip
+asdf/files.zip
 asdfae.txt
 asdfas.txt
 asdfasdf
@@ -3895,6 +3897,7 @@ backdoor
 backdoor.php
 backdoor.txt
 backdoor.zip
+backed.zip
 backedup
 backedup.txt
 backedup.zip
@@ -3943,6 +3946,11 @@ backup.txt
 Backup.zip
 backup.zip
 backup.zip.bak
+backup/1.zip
+backup/a.zip
+backup/backup.gzip
+backup/backup.zip
+backup/test.zip
 backup1.zip
 backup2.txt
 backup2.zip
@@ -3993,6 +4001,8 @@ backups.png
 backups.txt
 Backups.zip
 backups.zip
+backups/backups.zip
+backups/test.zip
 backupz
 backupz.gzip
 backupz.php
@@ -7873,6 +7883,9 @@ errors.txt
 escalate.txt
 escalate.zip
 eslint.config.js
+esp32
+esp32.txt
+esp32.zip
 etc.txt
 eth.7z
 eth.bak
@@ -8232,12 +8245,15 @@ files.txt
 files.zip
 files/0.txt
 files/1.txt
+files/1.zip
 files/a.txt
+files/a.zip
 files/address.txt
 files/addy.txt
 files/addy.zip
 files/alpha.zip
 files/b.zip
+files/backup.zip
 files/beta.zip
 files/bot.txt
 files/bot.zip
@@ -8954,7 +8970,9 @@ gs.txt
 gta.php
 gta.txt
 gta5.txt
+gta6.json
 gta6.txt
+gta6.zip
 guanliyuan
 guanliyuan.config
 guanliyuan.gzip
@@ -12958,6 +12976,7 @@ p.txt
 p.xls
 P.zip
 p.zip
+p1
 p1.7z
 p1.bmp
 p1.csv
@@ -12977,9 +12996,13 @@ p1bot.txt
 p1bot.zip
 p1bots.txt
 p1bots.zip
+p2
 p2.php
 p2.txt
+p2.zip
+p3
 p3.txt
+p3.zip
 p4.txt
 p5.txt
 pa.txt
@@ -15936,6 +15959,10 @@ songkhaw.html
 songkhaw.json
 songkhaw.php
 songkhaw.txt
+sonicwall.csv
+sonicwall.gzip
+sonicwall.txt
+sonicwall.zip
 sonnet.gzip
 sonnet.json
 sonnet.php
