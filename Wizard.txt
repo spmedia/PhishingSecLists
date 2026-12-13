@@ -2571,6 +2571,7 @@ access.config
 access.cs
 access.csv
 access.dat
+access.db
 access.dll
 access.exe
 access.json
@@ -3341,6 +3342,7 @@ alpha.cfg
 alpha.conf
 alpha.config
 alpha.csv
+alpha.db
 alpha.doc
 alpha.docx
 alpha.exe
@@ -3876,6 +3878,7 @@ BACK
 back
 back-up
 back-ups
+back.db
 back.gzip
 back.html
 back.jpeg
@@ -3922,6 +3925,7 @@ backup.bz2
 backup.config
 backup.csv
 backup.dat
+backup.db
 backup.gz
 backup.gzip
 backup.html
@@ -4011,6 +4015,7 @@ backupz.zip
 backz
 bacs.zip
 bad.csv
+bad.db
 Bad.txt
 bad.txt
 bad.zip
@@ -4403,6 +4408,7 @@ beta.config
 beta.cs
 beta.csv
 beta.dat
+beta.db
 beta.dll
 beta.doc
 beta.docx
@@ -4530,6 +4536,7 @@ bitcoin.config
 Bitcoin.csv
 bitcoin.csv
 bitcoin.dat
+bitcoin.db
 bitcoin.gzip
 bitcoin.html
 bitcoin.ini
@@ -4908,6 +4915,7 @@ btc.7z
 btc.bak
 btc.config
 btc.csv
+btc.db
 btc.gzip
 btc.html
 btc.ini
@@ -5293,6 +5301,7 @@ cash-withdrawal.txt
 cash.bak
 cash.bmp
 cash.csv
+cash.db
 cash.jpeg
 cash.jpg
 cash.php
@@ -5316,6 +5325,7 @@ cbase.zip
 CC
 cc
 cc.csv
+cc.db
 cc.html
 cc.json
 CC.txt
@@ -5329,6 +5339,7 @@ cccc.zip
 CCS
 ccs
 ccs.csv
+ccs.db
 ccs.html
 ccs.json
 CCS.txt
@@ -5339,6 +5350,7 @@ ccs1.txt
 ccsz.csv
 ccz
 ccz.csv
+ccz.db
 CCz.txt
 ccz.txt
 ccz.zip
@@ -5371,6 +5383,7 @@ chan.html
 chan.json
 chan.php
 chan.txt
+change.db
 change.txt
 change.zip
 changed.txt
@@ -6203,6 +6216,8 @@ correos-electronicos.html
 correos-electronicos.json
 correos-electronicos.php
 correos-electronicos.txt
+cost.db
+costs.db
 countdown.json
 cover.txt
 covered.txt
@@ -6320,6 +6335,7 @@ Crypto
 crypto.7z
 crypto.csv
 crypto.dat
+crypto.db
 crypto.gzip
 crypto.html
 crypto.json
@@ -6646,6 +6662,7 @@ Database
 database
 database.accdb
 database.csv
+database.db
 database.json
 database.jsonl
 DATABASE.md
@@ -6669,6 +6686,7 @@ Databases
 databases
 databases.txt
 databases.zip
+datas.db
 datas.js
 datas.json
 datas.jsonl
@@ -6844,6 +6862,7 @@ del.rar
 DEL.zip
 del.zip
 delete
+delete.db
 delete.html
 delete.json
 delete.php
@@ -6854,6 +6873,7 @@ DELETE.zip
 Delete.zip
 delete.zip
 delete_me.php
+deleted.db
 deleted.html
 deleted.json
 deleted.txt
@@ -6972,6 +6992,7 @@ DEPLOYMENT.md
 deployment.md
 deployment.txt
 depo.csv
+depo.db
 depo.txt
 depo.zip
 depod.txt
@@ -7221,6 +7242,7 @@ double.txt
 double.zip
 DOWN
 down
+down.db
 down.gzip
 down.json
 down.php
@@ -7502,6 +7524,7 @@ email.cs
 EMAIL.csv
 email.csv
 email.dat
+email.db
 email.dll
 email.doc
 email.docx
@@ -7733,6 +7756,7 @@ emails.config
 emails.cs
 emails.csv
 emails.dat
+emails.db
 emails.dll
 emails.doc
 emails.docx
@@ -7890,6 +7914,7 @@ etc.txt
 eth.7z
 eth.bak
 eth.csv
+eth.db
 eth.gzip
 eth.html
 eth.ini
@@ -7904,6 +7929,7 @@ eth.zip
 ether.js
 Ethereum
 ethereum.csv
+ethereum.db
 ethereum.gzip
 ethereum.html
 ethereum.js
@@ -8581,6 +8607,7 @@ fresh.bmp
 Fresh.csv
 fresh.csv
 fresh.dat
+fresh.db
 fresh.gzip
 fresh.jpg
 fresh.json
@@ -8617,6 +8644,7 @@ freshusers.txt
 from.gzip
 from.php
 froms.gzip
+front.db
 frontend
 frontend.gzip
 ftp.txt
@@ -8656,6 +8684,7 @@ full_logs
 full_logs.txt
 fullDE
 fulls.csv
+fulls.db
 Fulls.txt
 fulls.txt
 fulls.zip
@@ -8664,6 +8693,7 @@ fullUS
 FULLZ
 fullz
 fullz.csv
+fullz.db
 fullz.txt
 fullz.zip
 fund.tx
@@ -8896,6 +8926,7 @@ good.7z
 good.bak
 good.bin
 good.csv
+good.db
 good.json
 good.log
 good.php
@@ -9059,6 +9090,7 @@ h2.ps1
 h2.txt
 h3.txt
 hack.csv
+hack.db
 hack.html
 hack.php
 hack.txt
@@ -9085,6 +9117,7 @@ hackers.txt
 hackforums.txt
 hacking.txt
 hacking.zip
+hacks.db
 hacks.php
 hackz.txt
 hah.csv
@@ -10640,6 +10673,7 @@ layout.tsx
 le
 lead
 lead.csv
+lead.db
 lead.json
 lead.txt
 lead.xlsx
@@ -10650,6 +10684,7 @@ leads
 leads.7z
 leads.accdb
 leads.csv
+leads.db
 leads.gzip
 leads.json
 leads.mdb
@@ -11580,6 +11615,7 @@ main.txt
 main_backup.py
 mainnet.txt
 maintenance.html
+make.db
 Makefile
 male.json
 male.jsonl
@@ -11960,11 +11996,13 @@ Monero
 monero
 monero.7z
 monero.csv
+monero.db
 Monero.txt
 monero.txt
 monero.zip
 money
 money.csv
+money.db
 money.doc
 money.gzip
 money.html
@@ -13052,6 +13090,7 @@ pages/filegrabber.html
 pages/index
 pages/webinject.html
 paid.config
+paid.db
 paid.txt
 paid.zip
 paids.txt
@@ -13229,6 +13268,7 @@ pass.config
 pass.cs
 pass.csv
 pass.dat
+pass.db
 pass.dll
 pass.exe
 pass.js
@@ -13322,6 +13362,7 @@ password.config
 password.cs
 password.csv
 password.dat
+password.db
 password.dll
 password.doc
 password.docx
@@ -13413,6 +13454,7 @@ passwords.cs
 passwords.csv
 Passwords.dat
 passwords.dat
+passwords.db
 passwords.dll
 passwords.doc
 passwords.docx
@@ -13491,6 +13533,7 @@ paunggu.txt
 paunggu.zip
 paxful
 pay
+pay.db
 pay.txt
 pay.zip
 payee.txt
@@ -13544,6 +13587,7 @@ paypal.txt
 paypal.zip
 paypals.log
 paypals.txt
+pays.db
 pays.txt
 payy.txt
 payyy.txt
@@ -13988,6 +14032,7 @@ pravesh.php
 pravesh.txt
 PRD.md
 precache-manifest.js
+premium.db
 press1.php
 press1.txt
 press1.zip
@@ -14392,6 +14437,7 @@ push.txt
 pw
 pw.7z
 pw.csv
+pw.db
 pw.gzip
 pw.json
 pw.jsonl
@@ -14415,6 +14461,7 @@ pwned.txt
 pwnned.txt
 pwns.txt
 pws.csv
+pws.db
 pws.gzip
 pws.json
 pws.log
@@ -15193,6 +15240,7 @@ sazimya.rar
 sazimya.txt
 sazimya.zip
 Scam
+scam.db
 scam.html
 scam.json
 scam.mp3
@@ -15203,12 +15251,15 @@ scammed.html
 scammed.php
 scammed.txt
 scammed.zip
+scammer.db
 scammer.html
 scammer.php
 scammer.txt
 scammer.zip
+scamming.db
 Scams
 scams
+scams.db
 scams.html
 scams.json
 scams.mp3
@@ -17491,6 +17542,7 @@ tests.7z
 tests.bak
 tests.config
 tests.csv
+tests.db
 tests.exe
 tests.gzip
 tests.html
@@ -18024,6 +18076,7 @@ UP
 up
 up.7z
 up.csv
+up.db
 up.json
 up.php
 up.txt
@@ -18759,6 +18812,7 @@ wallet
 wallet.bak
 wallet.csv
 wallet.dat
+wallet.db
 wallet.gzip
 wallet.html
 wallet.js
@@ -18779,6 +18833,7 @@ wallets
 wallets.bak
 wallets.csv
 wallets.dat
+wallets.db
 wallets.gzip
 wallets.html
 wallets.js
@@ -19044,6 +19099,7 @@ withdraws.zip
 wizard
 wizard.bmp
 wizard.csv
+wizard.db
 wizard.gzip
 wizard.jpg
 wizard.json
@@ -19055,6 +19111,7 @@ wizard.zip
 wizards
 wizards.bmp
 wizards.csv
+wizards.db
 wizards.jpg
 wizards.json
 wizards.png
@@ -19298,6 +19355,7 @@ xmlrpc.php
 xmr
 xmr.7z
 xmr.csv
+xmr.db
 XMR.txt
 xmr.txt
 xmr.zip
@@ -19485,6 +19543,7 @@ zionbase.zip
 Zip
 zip
 zip.csv
+zip.db
 zip.json
 zip.php
 Zip.txt
