@@ -2535,6 +2535,7 @@
 7777.ps1
 7777.txt
 77777.txt
+7z
 8
 8.7z
 8.accdb
@@ -8381,6 +8382,7 @@ eval.php
 event.txt
 events.txt
 everything.ini
+evidence
 EXAMPLE
 example
 example.config
@@ -8893,6 +8895,10 @@ fish.json
 fish.log
 fish.txt
 fished.txt
+fisher
+fisher1
+fisher2
+fishing
 five.txt
 five.zip
 fix.log
@@ -15672,6 +15678,9 @@ real.txt
 reals.txt
 rec.txt
 rec.zip
+recon
+recon1
+recon2
 record.csv
 record.json
 record.php
@@ -16109,8 +16118,11 @@ sample2.csv
 sample_component.jsx
 sample_data.json
 sample_page.html
+samples
 samples.txt
 samples.zip
+samples1
+samples2
 samsung.txt
 sandbox
 sandbox.php
