@@ -143,6 +143,7 @@
 .goosehints
 .gpt-engineer
 .hermes
+.hermes_history
 .hg
 .hg/hgrc
 .hta
@@ -3928,6 +3929,9 @@ astro.config.mjs
 ATT.txt
 att.txt
 att.zip
+attachment
+attachment.zip
+attachments.zip
 au.txt
 audio.mp3
 audio.txt
@@ -3950,6 +3954,7 @@ auth.7z
 auth.csv
 auth.gzip
 auth.json
+auth.lock
 auth.php
 auth.rar
 auth.txt
@@ -5314,6 +5319,8 @@ cachdanhsach.txt
 cachdanhsach.zip
 cache
 cache.php
+cache.txt
+cache.zip
 cad.txt
 Caddyfile
 caidat.gzip
@@ -6608,9 +6615,12 @@ craps.txt
 crapz.txt
 cred.txt
 cred.zip
+credentials
 credentials.json
+credentials.php
 credentials.txt
 credentials.xml
+credentials.zip
 credit.csv
 credit.txt
 credit.zip
@@ -6640,7 +6650,10 @@ crimes.txt
 crimes.zip
 CriticalBreachDetected.pdf
 cron
+cron.php
 cron.sh
+cron.txt
+cron.zip
 crossdomain.xml
 crowdstrike.txt
 crowdstrike.zip
@@ -9736,6 +9749,7 @@ helpme.zip
 here.json
 here.txt
 here.zip
+hermes_history
 hey.json
 hey.txt
 hey.zip
@@ -12515,6 +12529,7 @@ memcached/
 meme.txt
 memes.txt
 memlogin/
+memories
 memory
 memory.json
 MEMORY.md
@@ -13856,6 +13871,7 @@ paid.db
 paid.txt
 paid.zip
 paids.txt
+pairing
 paisa.gzip
 paisa.html
 paisa.jpg
@@ -14765,12 +14781,14 @@ planning
 planning.txt
 planning.zip
 planning/README.md
+plans
 plans.csv
 plans.doc
 plans.txt
 plans.zip
 platform.txt
 platform.zip
+platforms
 play.mp3
 playground
 playground.php
@@ -15972,6 +15990,7 @@ run_test.py
 runner.hta
 runner.rs
 runner3.hta
+runtime
 runtime.js
 runtime.lock
 rus.json
@@ -16809,6 +16828,7 @@ six.txt
 six.zip
 skills
 skills-lock.json
+skills.txt
 skills.yaml
 skim.txt
 skimmed.txt
@@ -16817,6 +16837,8 @@ skimmer.txt
 skimmer.zip
 skimmers.txt
 skims.txt
+skins
+skins.txt
 Skype.txt
 skype.txt
 slip.bak
@@ -17445,6 +17467,7 @@ stat.php
 stat.rar
 stat.txt
 stat.zip
+state
 state.json
 states.json
 static
