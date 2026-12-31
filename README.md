@@ -156,6 +156,14 @@ Scanning an AI vibe coded ransomware DLS from a new group that started posting v
 
 ---
 
+Example 14:
+
+Another ransomware group leaving a `README.md` in their root dir. This one has instructions on how to update their website and commands to run.
+
+![](https://i.imgur.com/hKwA35M.png)
+
+---
+
 # Commands / Quick Cheat Sheet 📃
 
 This is just a quick lil reference section to help you increase your odds of finding a hit and getting around certain blocks.
